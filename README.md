@@ -1,2 +1,17 @@
-# cybersecurity-portfolio
-Hands-on cybersecurity labs, Python automation scripts, SQL log queries, and incident response documentation.
+# Cybersecurity Operations Portfolio
+
+Welcome to my cybersecurity portfolio. This repository documents my hands-on technical work in **Security Operations (SOC)**, **log analysis**, **threat detection**, and **security automation** as I complete the Google Cybersecurity Certificate.
+
+## Repository Contents
+
+* **[Python Automation](./python-automation/):** Scripts for parsing authentication logs, extracting suspicious IP addresses, and automating repetitive triage tasks.
+* **[SQL Log Analysis](./sql-log-analysis/):** Queries designed to filter large event datasets, detect brute-force patterns, and audit user access anomalies.
+* **[Incident Response Playbooks](./incident-response/):** Structured triage and containment workflows mapped to the NIST Cybersecurity Framework (CSF).
+
+## Technical Stack
+* **Languages:** Python, SQL, Bash
+* **Operating Systems:** Linux (Ubuntu/Kali), macOS
+* **Concepts & Frameworks:** NIST CSF, CIA Triad, SIEM Triage, TCP/IP & Packet Analysis, IAM
+
+## Connect
+* **LinkedIn:** [Your LinkedIn URL]
