@@ -14,4 +14,4 @@ Welcome to my cybersecurity portfolio. This repository documents my hands-on tec
 * **Concepts & Frameworks:** NIST CSF, CIA Triad, SIEM Triage, TCP/IP & Packet Analysis, IAM
 
 ## Connect
-* **LinkedIn:** [Your LinkedIn URL]
+* **LinkedIn:** www.linkedin.com/in/christopher-horton-8b5ba4232
