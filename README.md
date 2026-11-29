@@ -7,6 +7,7 @@ Welcome to my cybersecurity portfolio. This repository documents my hands-on tec
 * **[Python Automation](./python-automation/):** Scripts for parsing authentication logs, extracting suspicious IP addresses, and automating repetitive triage tasks.
 * **[SQL Log Analysis](./sql-log-analysis/):** Queries designed to filter large event datasets, detect brute-force patterns, and audit user access anomalies.
 * **[Incident Response Playbooks](./incident-response/):** Structured triage and containment workflows mapped to the NIST Cybersecurity Framework (CSF).
+* **[Linux Hardening](./linux-hardening/ssh_and_permissions_lab.md):** Hands-on audit of Linux file permissions, principle of least privilege enforcement, OpenSSH (`sshd`) hardening, and `ufw` rate-limiting.
 
 ## Technical Stack
 * **Languages:** Python, SQL, Bash
